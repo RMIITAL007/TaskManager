@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+</head>
+<body>
+    <link rel="stylesheet" href="miniproject.css">
+    <div class="container">
+        <h1> Task Manager</h1>
+        
+        <div class="menu-section">
+            <h2 style="color: #667eea; margin-bottom: 20px;">Select an Option</h2>
+            <div class="menu-options">
+                <button class="option" onclick="handleChoice(1)">1 → Add</button>
+                <button class="option" onclick="handleChoice(2)">2 → View</button>
+                <button class="option" onclick="handleChoice(3)">3 → Delete</button>
+                <button class="option" onclick="handleChoice(4)">4 → Exit</button>
+            </div>
+            <div class="choice-input-group">
+                <input type="number" id="choiceInput" placeholder="Enter 1, 2, 3, or 4" min="1" max="4">
+                <button onclick="handleChoice1()">Submit</button>
+            </div>
+        </div>
+
+        <div id="addTaskSection" class="content-section">
+            <div class="section-title">➕ Add New Task</div>
+            <input type="text" id="taskDescription" placeholder="Enter task description">
+            <input type="text" id="taskRole" placeholder="Enter role (optional)">
+            <button class="add-btn" onclick="addTask()">Add Task</button>
+        </div>
+
+        <div id="viewTaskSection" class="content-section">
+            <div class="section-title">📖 All Tasks</div>
+            <ul id="taskList"></ul>
+            <div id="noTasksView" class="empty-message">No tasks yet</div>
+        </div>
+
+        <div id="deleteTaskSection" class="content-section">
+            <div class="section-title">🗑️ Delete a Task</div>
+            <ul id="deleteList"></ul>
+            <div id="noTasksDelete" class="empty-message">No tasks to delete</div>
+        </div>
+    </div>
+
+    <script src="miniprojecrt.js"></script>
+</body>
+</html>
